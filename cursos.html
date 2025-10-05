@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Laboratorio 06</title>
+</head>
+<body>    
+    <header>
+        <h1>Inscripción a Cursos</h1>
+    </header>    
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="registro.html">Registro Boletín</a></li>
+            <li><a href="lenguajes.html">Lenguajes</a></li>
+            <li><a href="validacion.html">Validación</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h2>Formulario de Inscripción</h2>
+        
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Datos Personales</legend>
+                
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre Completo"required><br><br>
+                
+                <label for="apellido">Apellido:</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Ingrese su apellido"required><br><br>
+                
+                <label for="documento">DNI:</label>
+                <input type="text" id="DNI" name="documento" placeholder="Ej: 12345678" pattern="[0-9]{8}"title="Debe ingresar 8 dígitos"
+                    required><br><br>
+                
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required><br><br>
+            </fieldset>
+            
+            <fieldset>
+                <legend>Información del Curso</legend>
+                
+                <label for="curso">Selección de Curso:</label>
+                <select id="curso" name="curso" required>
+                    <option value="">-- Seleccione un curso --</option>
+                    <option value="desarrollo-web">Desarrollo Web con HTML5 y CSS3</option>
+                    <option value="python-avanzado">Python Avanzado</option>
+                    <option value="base-datos">Bases de Datos SQL</option>
+                </select>
+                <br><br>
+                
+                <label>Modalidad:</label><br>
+                <input type="radio" id="presencial" name="modalidad" value="presencial" required>
+                <label for="presencial">Presencial</label><br>
+                
+                <input type="radio" id="virtual" name="modalidad" value="virtual" required>
+                <label for="virtual">Virtual</label><br><br>
+                
+                <label>Horarios Disponibles:</label><br>
+                
+                <input type="checkbox" id="mañana" name="horarios" value="mañana">
+                <label for="mañana">Mañana (8:00 AM - 12:00 PM)</label><br>
+                
+                <input type="checkbox" id="tarde" name="horarios" value="tarde">
+                <label for="tarde">Tarde (2:00 PM - 6:00 PM)</label><br>
+
+                <input type="checkbox" id="noche" name="horarios" value="noche">
+                <label for="noche">Noche (6:00 PM - 10:00 PM)</label><br><br>
+                
+                <label for="comentarios">Comentarios Adicionales:</label><br>
+                
+                <textarea id="comentarios" name="comentarios" rows="5" cols="50"
+                    placeholder="Escriba aquí cualquier comentario o pregunta adicional..."></textarea><br><br>
+            </fieldset>
+            
+            <button type="submit">Enviar</button>
+            <button type="reset">Restablecer</button>
+        </form>        
+        <hr>       
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 - Laboratorio de Desarrollo Web</p>
+        <p><a href="index.html">Volver al inicio</a></p>
+    </footer>
+</body>
+</html>
